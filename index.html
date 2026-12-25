@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comptabilité Pro — Version Tunisie 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">📊 COMPTABILITÉ PRO <span class="tag">Tunisie · DT · TVA 19 %</span></div>
+    <div class="top-actions">
+      <span id="lblSociete" class="societe">🏢 Aucune société configurée</span>
+      <button class="btn btn-accent" onclick="UI.show('parametres')">⚙️ Paramètres</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="content" id="content"></main>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <footer class="footer">
+    Données enregistrées localement dans votre navigateur ·
+    <a href="Tutoriel Complet - Version Tunisie 2026 (SARL TechPro Services).docx" download>📘 Télécharger le tutoriel complet (.docx)</a>
+  </footer>
+
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+  <script>UI.init();</script>
+</body>
+</html>
